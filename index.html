@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en-CA" class="no-js" data-crust="round">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pizza Nostra — New Jersey thin crust &amp; Sicilian pizza on Lakeshore Rd, Mississauga</title>
+<meta name="description" content="Family-run pizzeria with two shops on Lakeshore Road in Mississauga. 16-inch New Jersey thin crust and Sicilian square pies, dough made fresh daily. Pickup at both, delivery from the East shop.">
+<meta name="theme-color" content="#ecebe7">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=pilcrow-rounded@400,500,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.replace('no-js','js')</script>
+</head>
+<body>
+
+<header class="bar">
+  <a class="wordmark" href="#top" aria-label="Pizza Nostra, home">pizza nostra</a>
+  <nav aria-label="Main">
+    <a href="#menu">Menu</a>
+    <a class="hide-sm" href="#crusts">Crusts</a>
+    <a class="hide-sm" href="#shops">Shops</a>
+    <a class="hide-sm" href="#story">Story</a>
+  </nav>
+  <a class="btn btn-sm" href="#shops">Order</a>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero" aria-labelledby="h1">
+  <div class="hero-copy">
+    <h1 id="h1" data-rise>pizza<br>nostra</h1>
+    <p class="lead" data-rise>New Jersey thin crust and Sicilian squares, made by one family on Lakeshore Road in Mississauga since 2015.</p>
+    <div class="hero-act" data-rise>
+      <a class="btn" href="#shops">Order for pickup</a>
+      <a class="link" href="#menu">See the menu</a>
+    </div>
+    <ul class="status-list" data-rise aria-label="Open right now">
+      <li><span class="shape round" aria-hidden="true"></span><span><b>West</b> 362 Lakeshore Rd W</span><span class="status" data-status="west">Open Wed to Sun</span></li>
+      <li><span class="shape square" aria-hidden="true"></span><span><b>East</b> 245 Lakeshore Rd E</span><span class="status" data-status="east">Open Tue to Sun</span></li>
+    </ul>
+  </div>
+  <figure class="hero-disc">
+    <img src="img/round-byo.webp" width="1800" height="1800" alt="A 16-inch thin crust pie with mushrooms, green peppers, onions and sausage, seen from above in its box" fetchpriority="high">
+  </figure>
+</section>
+
+<!-- CRUSTS -->
+<section class="crusts" id="crusts" aria-labelledby="crusts-h">
+  <div class="crusts-pic">
+    <div class="shape-frame" data-shape="round">
+      <img data-for="round" src="img/round-marco.webp" width="1200" height="1200" alt="The Marco Special: pepperoni, fresh basil and two mozzarellas on a 16-inch thin crust" loading="lazy">
+      <img data-for="square" src="img/square-sicilian.webp" width="1200" height="1200" alt="A Sicilian square pie covered in pepperoni on a steel peel" loading="lazy">
+      <img data-for="slice" src="img/slice-cheese.webp" width="640" height="640" alt="A cheese pie on its tray with slices already taken" loading="lazy">
+    </div>
+  </div>
+  <div class="crusts-copy">
+    <h2 id="crusts-h" data-rise>pick your crust.</h2>
+    <div class="tabs" role="tablist" aria-label="Crust" data-rise>
+      <button role="tab" id="tab-round" aria-controls="crust-panel" aria-selected="true" data-crust-pick="round">16″ round</button>
+      <button role="tab" id="tab-square" aria-controls="crust-panel" aria-selected="false" data-crust-pick="square">Sicilian square</button>
+      <button role="tab" id="tab-slice" aria-controls="crust-panel" aria-selected="false" data-crust-pick="slice">By the slice</button>
+    </div>
+    <div class="crust-panel" id="crust-panel" role="tabpanel" aria-labelledby="tab-round" aria-live="polite">
+      <div data-panel="round">
+        <h3>thin, wide, foldable.</h3>
+        <p>Andrea's New Jersey pie. Dough made that morning, stretched by hand, baked thin and cut in eight slices you can fold in half.</p>
+        <p class="facts"><span>8 slices</span><span>Feeds 3 to 4</span><span>From $22</span></p>
+      </div>
+      <div data-panel="square" hidden>
+        <h3>thick, soft, square.</h3>
+        <p>Pan-stretched, left to rise a couple of hours, then baked tall and fluffy with a crisp, oily bottom. The party pie.</p>
+        <p class="facts"><span>16 slices</span><span>Feeds 4 to 8</span><span>From $27</span></p>
+      </div>
+      <div data-panel="slice" hidden>
+        <h3>slices, noon to 4.</h3>
+        <p>Lunch at the counter. One slice is a quarter of a 16″ pie, out from about noon until 4 pm or until they're gone.</p>
+        <p class="facts"><span>Quarter pie</span><span>Noon to 4 pm</span><span>From $5</span></p>
+      </div>
+    </div>
+    <div class="cells" data-rise>
+      <a class="cell cell-ink" href="#menu" data-go-menu>See these prices</a>
+      <a class="cell cell-soft" href="#shops">Call to order</a>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="menu" id="menu" aria-labelledby="menu-h">
+  <div class="menu-head">
+    <h2 id="menu-h" data-rise>the menu.</h2>
+    <p data-rise>Dough made fresh in house every day, never frozen. Every price includes tax.</p>
+  </div>
+
+  <div class="menu-tools">
+    <div class="toggle" role="radiogroup" aria-label="Show prices for">
+      <button role="radio" aria-checked="true" data-crust-pick="round"><span class="shape round" aria-hidden="true"></span>16″ round</button>
+      <button role="radio" aria-checked="false" data-crust-pick="square"><span class="shape square" aria-hidden="true"></span>Sicilian</button>
+    </div>
+    <nav class="cats" aria-label="Menu sections">
+      <a href="#m-meat">Meat</a><a href="#m-vodka">Vodka</a><a href="#m-veg">Vegetarian</a><a href="#m-build">Build your own</a><a href="#m-slices">Slices</a><a href="#m-extras">Dips &amp; drinks</a>
+    </nav>
+  </div>
+
+  <div class="menu-body">
+  <div class="menu-frame" aria-hidden="true">
+    <div class="mf-shape">
+      <img data-cat="m-meat" data-only="round" class="on" src="img/round-marco.webp" width="1200" height="1200" alt="" loading="lazy">
+      <img data-cat="m-meat" data-only="square" src="img/square-sicilian.webp" width="1200" height="1200" alt="" loading="lazy">
+      <img data-cat="m-vodka" src="img/sauce.webp" width="600" height="600" alt="" loading="lazy">
+      <img data-cat="m-veg" src="img/slice-cheese.webp" width="640" height="640" alt="" loading="lazy">
+      <img data-cat="m-build" src="img/round-byo.webp" width="1800" height="1800" alt="" loading="lazy">
+      <img data-cat="m-slices" src="img/sicilian-corner.webp" width="600" height="600" alt="" loading="lazy">
+      <img data-cat="m-extras" src="img/store.webp" width="640" height="480" alt="" loading="lazy">
+    </div>
+  </div>
+  <div class="menu-list">
+  <div class="cat" id="m-meat">
+    <div class="cat-head">
+      <img src="img/round-marco.webp" width="1200" height="1200" alt="" loading="lazy">
+      <h3>meat pies</h3><span class="count">12 pies</span>
+    </div>
+    <ul class="items">
+      <li class="item"><span class="bullet" aria-hidden="true"></span><div><div class="row"><h4>Marco Special</h4><span class="price" data-r="34" data-s="39">$34 · $39</span></div><p>Pepperoni, oregano, fresh basil, fresh and aged mozzarella, tomato sauce.</p><p class="note">House favourite</p></div></li>
+      <li class="item"><span class="bullet" aria-hidden="true"></span><div><div class="row"><h4>Pepperoni</h4><span class="price" data-r="29" data-s="34">$29 · $34</span></div><p>Pepperoni, mozzarella, tomato sauce.</p></div></li>
+      <li class="item"><span class="bullet" aria-hidden="true"></span><div><div class="row"><h4>Double Pepperoni</h4><span class="price" data-r="32" data-s="37">$32 · $37</span></div><p>Loaded with pepperoni, edge to edge.</p></div></li>
+      <li class="item"><span class="bullet" aria-hidden="true"></span><div><div class="row"><h4>Thicc Boy</h4><span class="price" data-r="34" data-s="39">$34 · $39</span></div><p>Pepperoni, chicken, spinach, mozzarella, tomato sauce.</p><p class="note">House favourite</p></div></li>
+      <li class="item"><span class="bullet" aria-hidden="true"></span><div><div class="row"><h4>Jalapeño Rancher</h4><span class="price" data-r="34" data-s="39">$34 · $39</span></div><p>Honey garlic chicken, fresh jalapeños, mozzarella, ranch drizzle. No tomato sauce.</p><p class="note">Hot</p></div></li>
+      <li class="item"><span class="bullet" aria-hidden="true"></span><div><div class="row"><h4>Meat Lover</h4><span class="price" data-r="36" data-s="41">$36 · $41</span></div><p>Bacon, pepperoni, soppressata, mozzarella, tomato sauce.</p></div></li>
+      <li class="item"><span class="bullet" aria-hidden="true"></span><div><div class="row"><h4>Canadian</h4><span class="price" data-r="36" data-s="41">$36 · $41</span></div><p>Double-smoked bacon, mushrooms, pepperoni, mozzarella, tomato sauce, maple syrup drizzle.</p></div></li>
+      <li class="item"><span class="bullet" aria-hidden="true"></span><div><div class="row"><h4>Calabrese</h4><span class="price" data-r="34" data-s="39">$34 · $39</span></div><p>Soppressata, black olives, mozzarella, Grana Padano, tomato sauce.</p></div></li>
+      <li class="item"><span class="bullet" aria-hidden="true"></span><div><div class="row"><h4>Sammy</h4><span class="price" data-r="36" data-s="41">$36 · $41</span></div><p>Our cheese pie with soppressata, green and black olives and mushrooms.</p></div></li>
+      <li class="item"><span class="bullet" aria-hidden="true"></span><div><div class="row"><h4>Meaty Margherita</h4><span class="price" data-r="32" data-s="37">$32 · $37</span></div><p>Fresh and aged mozzarella, fresh basil, soppressata, tomato sauce.</p></div></li>
+      <li class="item"><span class="bullet" aria-hidden="true"></span><div><div class="row"><h4>Firenze</h4><span class="price" data-r="32" data-s="37">$32 · $37</span></div><p>Grilled chicken, spinach, garlic, mozzarella, tomato sauce.</p></div></li>
+      <li class="item"><span class="bullet" aria-hidden="true"></span><div><div class="row"><h4>Hawaiian</h4><span class="price" data-r="32" data-s="37">$32 · $37</span></div><p>Pineapple, bacon, mozzarella, tomato sauce.</p></div></li>
+    </ul>
+  </div>
+
+  <div class="cat" id="m-vodka">
+    <div class="cat-head">
+      <img src="img/sauce.webp" width="600" height="600" alt="" loading="lazy">
+      <h3>vodka pies</h3><span class="count">3 pies</span>
+    </div>
+    <p class="cat-note">Our vodka sauce: tomatoes, heavy cream, bacon, onions, vodka and crushed chilies. It contains bacon, so none of these are vegetarian.</p>
+    <ul class="items">
+      <li class="item"><span class="bullet" aria-hidden="true"></span><div><div class="row"><h4>Vodka Pepperoni</h4><span class="price" data-r="33" data-s="38">$33 · $38</span></div><p>Vodka sauce, aged and fresh mozzarella, oregano, pepperoni.</p><p class="note">House favourite · Hot</p></div></li>
+      <li class="item"><span class="bullet" aria-hidden="true"></span><div><div class="row"><h4>Vodka Cheese</h4><span class="price" data-r="30" data-s="35">$30 · $35</span></div><p>Vodka sauce, oregano, aged and fresh mozzarella.</p><p class="note">House favourite · Hot</p></div></li>
+      <li class="item"><span class="bullet" aria-hidden="true"></span><div><div class="row"><h4>Spicy Vodka Margherita</h4><span class="price" data-r="33" data-s="38">$33 · $38</span></div><p>Spicy vodka sauce, fresh and aged mozzarella, fresh basil.</p><p class="note">Hot</p></div></li>
+    </ul>
+  </div>
+
+  <div class="cat" id="m-veg">
+    <div class="cat-head">
+      <img src="img/slice-cheese.webp" width="640" height="640" alt="" loading="lazy">
+      <h3>vegetarian</h3><span class="count">8 pies</span>
+    </div>
+    <ul class="items">
+      <li class="item"><span class="bullet" aria-hidden="true"></span><div><div class="row"><h4>Frank Special</h4><span class="price" data-r="23" data-s="28">$23 · $28</span></div><p>The classic tomato pie: tomato sauce, oregano, garlic, olive oil, Grana Padano. No mozzarella.</p><p class="note">House favourite</p></div></li>
+      <li class="item"><span class="bullet" aria-hidden="true"></span><div><div class="row"><h4>Cheese</h4><span class="price" data-r="26" data-s="31">$26 · $31</span></div><p>Mozzarella and tomato sauce.</p></div></li>
+      <li class="item"><span class="bullet" aria-hidden="true"></span><div><div class="row"><h4>Margherita</h4><span class="price" data-r="28" data-s="33">$28 · $33</span></div><p>Fresh and aged mozzarella, fresh basil, tomato sauce.</p></div></li>
+      <li class="item"><span class="bullet" aria-hidden="true"></span><div><div class="row"><h4>Garlic Bread Pizza</h4><span class="price" data-r="27" data-s="32">$27 · $32</span></div><p>Grana Padano, garlic, oregano, mozzarella. No tomato sauce.</p></div></li>
+      <li class="item"><span class="bullet" aria-hidden="true"></span><div><div class="row"><h4>Three Cheese</h4><span class="price" data-r="31" data-s="36">$31 · $36</span></div><p>Mozzarella, ricotta, Grana Padano, garlic, tomato sauce.</p></div></li>
+      <li class="item"><span class="bullet" aria-hidden="true"></span><div><div class="row"><h4>Spinach</h4><span class="price" data-r="31" data-s="36">$31 · $36</span></div><p>Mozzarella, ricotta, garlic, spinach. No tomato sauce.</p></div></li>
+      <li class="item"><span class="bullet" aria-hidden="true"></span><div><div class="row"><h4>Giardino</h4><span class="price" data-r="33" data-s="38">$33 · $38</span></div><p>Mushrooms, onions, roasted red peppers, mozzarella, tomato sauce.</p></div></li>
+      <li class="item"><span class="bullet" aria-hidden="true"></span><div><div class="row"><h4>Rustica</h4><span class="price" data-r="34" data-s="39">$34 · $39</span></div><p>Mushrooms, mozzarella, ricotta, garlic, olive oil, Grana Padano. No tomato sauce.</p></div></li>
+    </ul>
+  </div>
+
+  <div class="cat" id="m-build">
+    <div class="cat-head">
+      <img src="img/round-byo.webp" width="1800" height="1800" alt="" loading="lazy">
+      <h3>build your own</h3><span class="count">4 bases</span>
+    </div>
+    <ul class="items">
+      <li class="item"><span class="bullet" aria-hidden="true"></span><div><div class="row"><h4>Cheese base</h4><span class="price" data-r="26" data-s="31">$26 · $31</span></div><p>Mozzarella and tomato sauce, ready for toppings.</p></div></li>
+      <li class="item"><span class="bullet" aria-hidden="true"></span><div><div class="row"><h4>Pepperoni base</h4><span class="price" data-r="29" data-s="34">$29 · $34</span></div><p>Pepperoni, mozzarella, tomato sauce.</p></div></li>
+      <li class="item"><span class="bullet" aria-hidden="true"></span><div><div class="row"><h4>Red base</h4><span class="price" data-r="22" data-s="27">$22 · $27</span></div><p>Dough and tomato sauce, no cheese.</p><p class="note">Vegan</p></div></li>
+      <li class="item"><span class="bullet" aria-hidden="true"></span><div><div class="row"><h4>Dough base</h4><span class="price" data-r="22" data-s="27">$22 · $27</span></div><p>Just the dough. No sauce, no cheese.</p><p class="note">Vegan</p></div></li>
+    </ul>
+    <dl class="toppings">
+      <div><dt>Toppings, $3 each</dt><dd>Anchovies, fresh basil, bacon, black olives, green olives, fresh jalapeños, mushrooms, onions, pepperoni, pineapple, roasted red peppers, spinach.</dd></div>
+      <div><dt>Special toppings, $4 each</dt><dd>Grilled chicken, soppressata.</dd></div>
+      <div><dt>More cheese</dt><dd>Fresh mozzarella $4, mozzarella $4, ricotta $4, double cheese $4, extra cheese $3, Grana Padano $3.</dd></div>
+      <div><dt>Always free</dt><dd>Garlic, oregano, crushed chili flakes.</dd></div>
+    </dl>
+  </div>
+
+  <div class="cat" id="m-slices">
+    <div class="cat-head">
+      <img src="img/sicilian-corner.webp" width="600" height="600" alt="" loading="lazy">
+      <h3>slices</h3><span class="count">Noon to 4 pm</span>
+    </div>
+    <p class="cat-note">Out from about noon until 4 pm, or until they sell out. A round slice is two slices of the 16″ pie.</p>
+    <ul class="items">
+      <li class="item"><span class="bullet round" aria-hidden="true"></span><div><div class="row"><h4>Cheese</h4><span class="price fixed">$6</span></div></div></li>
+      <li class="item"><span class="bullet round" aria-hidden="true"></span><div><div class="row"><h4>Margherita</h4><span class="price fixed">$7</span></div></div></li>
+      <li class="item"><span class="bullet round" aria-hidden="true"></span><div><div class="row"><h4>Pepperoni</h4><span class="price fixed">$7</span></div></div></li>
+      <li class="item"><span class="bullet round" aria-hidden="true"></span><div><div class="row"><h4>Vodka Cheese</h4><span class="price fixed">$7</span></div></div></li>
+      <li class="item"><span class="bullet round" aria-hidden="true"></span><div><div class="row"><h4>Jalapeño Rancher</h4><span class="price fixed">$9</span></div></div></li>
+      <li class="item"><span class="bullet square" aria-hidden="true"></span><div><div class="row"><h4>Sicilian</h4><span class="price fixed">$5</span></div></div></li>
+      <li class="item"><span class="bullet square" aria-hidden="true"></span><div><div class="row"><h4>Sicilian Vodka Pepperoni</h4><span class="price fixed">$5</span></div></div></li>
+    </ul>
+  </div>
+
+  <div class="cat" id="m-extras">
+    <div class="cat-head">
+      <img src="img/store.webp" width="640" height="480" alt="" loading="lazy">
+      <h3>dips &amp; drinks</h3><span class="count">$3 each</span>
+    </div>
+    <ul class="items">
+      <li class="item"><span class="bullet round" aria-hidden="true"></span><div><div class="row"><h4>Dips</h4><span class="price fixed">$3</span></div><p>Creamy garlic, pizza sauce or Italian hot oil, in a 2 oz cup. Chili flakes are free on the pie, $3 on the side.</p></div></li>
+      <li class="item"><span class="bullet round" aria-hidden="true"></span><div><div class="row"><h4>Drinks</h4><span class="price fixed">$3</span></div><p>Coke, Diet Coke, Coke Zero, orange Crush, root beer, Dr Pepper, ginger ale, cream soda, Brio, Bubly, water.</p></div></li>
+    </ul>
+  </div>
+  </div>
+  </div>
+</section>
+
+<!-- STORY -->
+<section class="story" id="story" aria-labelledby="story-h">
+  <div class="story-panel">
+    <h2 id="story-h" data-rise>born on jane street.</h2>
+    <figure class="story-pic">
+      <img src="img/dough.webp" width="1100" height="1100" alt="Hands stretching a round of fresh pizza dough on a floured counter" loading="lazy">
+    </figure>
+    <div class="story-text">
+      <div data-rise>
+        <h3>The butcher shop</h3>
+        <p>Marco and Andrea Grande grew up working the counter at their father Rosario's butcher shop on Jane Street in Toronto. Marco still cuts and cures the meat that goes on the pies.</p>
+      </div>
+      <div data-rise>
+        <h3>The Jersey pie</h3>
+        <p>Andrea spent years running his cousin's pizzeria in New Jersey, and brought the dough and the thin, foldable pie home. With Lilly, they opened on Lakeshore in 2015.</p>
+      </div>
+      <a class="btn" href="#shops" data-rise>Order a pie</a>
+    </div>
+  </div>
+</section>
+
+<!-- SHOPS -->
+<section class="shops" id="shops" aria-labelledby="shops-h">
+  <div class="shops-head">
+    <h2 id="shops-h" data-rise>two shops on lakeshore.</h2>
+    <p data-rise>Same pizza at both. Call ahead: on busy nights a pickup order can take 45 to 60 minutes.</p>
+  </div>
+  <div class="ticket" data-rise>
+    <article class="stub" aria-labelledby="west-h">
+      <div class="stub-top">
+        <h3 id="west-h"><span class="shape round" aria-hidden="true"></span>west</h3>
+        <p class="addr"><a href="https://maps.google.com/?q=Pizza+Nostra,+362+Lakeshore+Rd+W,+Mississauga,+ON+L5H+1H3">362 Lakeshore Rd W<br>Mississauga, L5H 1H3</a></p>
+        <p class="how">Pickup only</p>
+        <p class="live" data-status="west">Open Wed to Sun</p>
+      </div>
+      <table class="hours" data-hours="west" aria-label="West shop hours">
+        <tr data-day="3"><th>Wed</th><td>12 – 8 pm</td></tr>
+        <tr data-day="4"><th>Thu</th><td>12 – 8 pm</td></tr>
+        <tr data-day="5"><th>Fri</th><td>12 – 9 pm</td></tr>
+        <tr data-day="6"><th>Sat</th><td>12 – 9 pm</td></tr>
+        <tr data-day="0"><th>Sun</th><td>12 – 8 pm</td></tr>
+        <tr data-day="1"><th>Mon</th><td>Closed</td></tr>
+        <tr data-day="2"><th>Tue</th><td>Closed</td></tr>
+      </table>
+      <div class="stub-acts">
+        <a class="bar-btn" href="tel:+19058913978">Call 905-891-3978</a>
+      </div>
+    </article>
+    <div class="perf" aria-hidden="true"><i></i></div>
+    <article class="stub" aria-labelledby="east-h">
+      <div class="stub-top">
+        <h3 id="east-h"><span class="shape square" aria-hidden="true"></span>east</h3>
+        <p class="addr"><a href="https://maps.google.com/?q=Pizza+Nostra,+245+Lakeshore+Rd+E,+Mississauga,+ON+L5G+1G8">245 Lakeshore Rd E<br>Mississauga, L5G 1G8</a></p>
+        <p class="how">Pickup, delivery or order online</p>
+        <p class="live" data-status="east">Open Tue to Sun</p>
+      </div>
+      <table class="hours" data-hours="east" aria-label="East shop hours">
+        <tr data-day="2"><th>Tue</th><td>12 – 8 pm</td></tr>
+        <tr data-day="3"><th>Wed</th><td>12 – 8 pm</td></tr>
+        <tr data-day="4"><th>Thu</th><td>12 – 8 pm</td></tr>
+        <tr data-day="5"><th>Fri</th><td>12 – 9 pm</td></tr>
+        <tr data-day="6"><th>Sat</th><td>12 – 9 pm</td></tr>
+        <tr data-day="0"><th>Sun</th><td>12 – 8 pm</td></tr>
+        <tr data-day="1"><th>Mon</th><td>Closed</td></tr>
+      </table>
+      <div class="stub-acts two">
+        <a class="bar-btn" href="https://pizzanostra.bycalibre.ca/" target="_blank" rel="noopener">Order online</a>
+        <a class="bar-btn soft" href="tel:+19052742734">Call 905-274-2734</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="mark" aria-label="Pizza Nostra" role="img">
+    <div class="mark-word">
+      <span class="r" style="--h:78%">p</span><span class="s" style="--h:92%">i</span><span class="r" style="--h:70%">z</span><span class="s" style="--h:84%">z</span><span class="r" style="--h:100%">a</span>
+    </div>
+    <div class="mark-word">
+      <span class="s" style="--h:88%">n</span><span class="r" style="--h:74%">o</span><span class="s" style="--h:96%">s</span><span class="r" style="--h:82%">t</span><span class="s" style="--h:72%">r</span><span class="r" style="--h:90%">a</span>
+    </div>
+  </div>
+  <div class="foot-cols">
+    <div>
+      <h2 class="foot-h">Menu</h2>
+      <a href="#m-meat">Meat pies</a><a href="#m-vodka">Vodka pies</a><a href="#m-veg">Vegetarian</a><a href="#m-slices">Slices</a>
+    </div>
+    <div>
+      <h2 class="foot-h">Pizza Nostra</h2>
+      <a href="#crusts">Crusts</a><a href="#story">Our story</a><a href="#shops">Hours</a><a href="https://pizzanostra.bycalibre.ca/" target="_blank" rel="noopener">Order online</a>
+    </div>
+    <div>
+      <h2 class="foot-h">Follow</h2>
+      <a href="https://instagram.com/pizzanostrainc/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/pizzanostrainc" target="_blank" rel="noopener">Facebook</a><a href="https://www.linkedin.com/company/pizza-nostra-inc" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <div class="foot-contact">
+      <p><b>West</b> 362 Lakeshore Rd W · <a href="tel:+19058913978">905-891-3978</a></p>
+      <p><b>East</b> 245 Lakeshore Rd E · <a href="tel:+19052742734">905-274-2734</a></p>
+    </div>
+  </div>
+  <div class="foot-last">
+    <p>© 2015–2026 Pizza Nostra Inc. Pie photos by Lilly Grande. Sicilian, dough and sauce photos from Pexels.</p>
+    <a class="btn btn-sm btn-light" href="#top">Back to top</a>
+  </div>
+</footer>
+
+<script src="page.js" defer></script>
+</body>
+</html>
